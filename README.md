@@ -37,7 +37,7 @@ class MadhanRajV:
         "degree"  : "B.Tech - AI and Data Science",
         "college" : "Panimalar Engg. College, Anna Univ.",
         "period"  : "Sep 2023 to Jun 2027",
-        "cgpa"    : "7.92 / 10  (till 5th Sem)",
+        "cgpa"    : "7.84 / 10  (till 5th Sem)",
     }
 
     stack = [
