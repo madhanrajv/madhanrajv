@@ -115,25 +115,39 @@ HSC: 64.5%
 
 ---
 
-## 07 / LIVE GITHUB ENGINEERING DASHBOARD
 
-**Real account information retrieved using GitHub APIs.**
+---
+
+## 07 / GITHUB ENGINEERING ACTIVITY
 
 <div align="center">
 
+### My Engineering Dashboard
+
+Real data retrieved directly from the GitHub API.
+
 <img
-src="./assets/github-dashboard.svg"
-width="100%"
-alt="Live GitHub Engineering Dashboard"
+  src="./assets/github-dashboard.svg"
+  width="100%"
+  alt="Madhan Raj V GitHub Engineering Dashboard"
 />
 
+<br/>
+
 <a href="https://github.com/madhanrajv?tab=repositories">
-EXPLORE MY REPOSITORIES
+  EXPLORE MY REPOSITORIES
+</a>
+
+&nbsp; · &nbsp;
+
+<a href="https://github.com/madhanrajv">
+  VIEW GITHUB PROFILE
 </a>
 
 </div>
 
 ---
+
 
 ## 08 / PROFESSIONAL CONNECT
 
