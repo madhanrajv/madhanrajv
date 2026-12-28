@@ -5,14 +5,11 @@
 
 ### AI & DATA SCIENCE | SOFTWARE DEVELOPMENT | CYBERSECURITY
 
-**Engineering practical solutions through AI, data and technology.**
+**Building intelligent applications. Exploring practical security solutions.**
 
-<a href="mailto:madhanv365@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-CONTACT-70B8FF?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://github.com/madhanrajv">
-  <img src="https://img.shields.io/badge/GITHUB-PROFILE-181717?style=for-the-badge&logo=github"/>
-</a>
+[Email](mailto:madhanv365@gmail.com) ·
+[LinkedIn](https://linkedin.com/in/madhanrajv) ·
+[GitHub](https://github.com/madhanrajv)
 
 </div>
 
@@ -20,111 +17,94 @@
 
 ## 01 / PROFESSIONAL PROFILE
 
-I'm Madhan Raj V, a final-year B.Tech Artificial Intelligence and Data Science student at Panimalar Engineering College, Anna University.
+I'm Madhan Raj V, a final-year B.Tech Artificial Intelligence and Data Science student at Panimalar Engineering College.
 
-I am interested in applying Artificial Intelligence tools, SQL, Excel and software technologies to practical engineering problems.
+I am interested in applying AI tools, database technologies and software development to practical engineering problems.
 
-My focus is on continuous technical development, building useful applications and gaining professional experience.
+**Career interests**
+- AI-assisted application development
+- SQL and data management
+- Web development
+- Cybersecurity concepts
+- Software engineering
 
-**Career Focus**
-- Artificial Intelligence and AI Tools
-- SQL and Data Management
-- Excel and Data Analysis
-- Web Development
-- Software Engineering
-
-| Profile | Details |
-|---|---|
-| Education | B.Tech AI & Data Science |
-| Institution | Panimalar Engineering College |
-| Graduation | 2027 |
-| CGPA | 7.92/10 |
-| Location | Chennai, India |
+**Education:** B.Tech AI & Data Science  
+**Graduation:** 2027  
+**CGPA:** 7.92/10  
+**Location:** Chennai, India
 
 ---
 
 ## 02 / TECHNICAL SKILLS
 
-**Web Technologies**
-
-HTML · CSS
-
-**Programming**
-
-Java (Basic)
-
-**Database**
-
-SQL (Intermediate)
-
-**Development Tools**
-
-Git · GitHub
-
-**Productivity & AI**
-
-Microsoft Excel · AI Tools
+| Category | Skills |
+|---|---|
+| Web | HTML, CSS |
+| Programming | Basic Java |
+| Database | Intermediate SQL |
+| Developer Tools | Git, GitHub |
+| Productivity | Excel, AI Tools |
 
 ---
 
-## 03 / FEATURED ENGINEERING PROJECT
+## 03 / FEATURED PROJECT
 
 # GEN AI SECURITY COPILOT
 
-An AI-assisted cybersecurity project focused on threat analysis and endpoint monitoring.
+An AI-assisted cybersecurity project designed around threat analysis and endpoint monitoring.
 
-### 01 — AI-ASSISTED THREAT ANALYSIS
+### MODULE 01 — AI-ASSISTED THREAT ANALYSIS
 
 - Cybersecurity knowledge retrieval.
 - TF-IDF and cosine similarity.
 - Generative AI assistance.
-- MITRE ATT&CK framework mapping.
+- MITRE ATT&CK mapping.
 
-### 02 — ENDPOINT MONITORING
+### MODULE 02 — ENDPOINT MONITORING
 
 - Host scanning.
 - Windows Firewall controls.
 - Canary-based tripwires.
 - File quarantine workflow.
 
-**Project:** Gen AI Security Copilot
+**Project technologies:** Refer to the actual project repository for implementation details.
 
 ---
 
 ## 04 / PROFESSIONAL EXPERIENCE
 
 ### CODE BIND TECHNOLOGY
-**Web Development Internship**
+
+**Web Development Intern**
 
 February 2025 – April 2025
 
-Practical exposure to web development and application development workflows.
+- Worked on web development activities.
+- Gained practical exposure to application development.
+- Worked with web technologies and development workflows.
 
 ---
 
 ## 05 / EDUCATION
 
-### PANIMALAR ENGINEERING COLLEGE
+**B.Tech — Artificial Intelligence and Data Science**
 
-Bachelor of Technology
+Panimalar Engineering College  
+Anna University | 2023–2027
 
-Artificial Intelligence and Data Science
+CGPA: 7.92/10
 
-2023 – 2027
+**Higher Secondary Education**
 
-**CGPA: 7.92 / 10**
+Vijayanta Higher Secondary School
 
-### VIJAYANTA HIGHER SECONDARY SCHOOL
-
-Higher Secondary Education
-
-**HSC: 64.5%**
+HSC: 64.5%
 
 ---
 
 ## 06 / CERTIFICATIONS & ACHIEVEMENTS
 
-- Google Gen AI — Kaggle Badges.
+- Google Gen AI — Kaggle badges.
 - Introduction to Cybersecurity — NASSCOM.
 - Introduction to Cybersecurity — Infosys Springboard.
 - Data Science for Beginners — 86/100.
@@ -137,9 +117,9 @@ Higher Secondary Education
 
 ## 07 / LIVE GITHUB ENGINEERING DASHBOARD
 
-<div align="center">
+**Real account information retrieved using GitHub APIs.**
 
-**Actual GitHub account data · Automatically refreshed**
+<div align="center">
 
 <img
 src="./assets/github-dashboard.svg"
@@ -148,7 +128,7 @@ alt="Live GitHub Engineering Dashboard"
 />
 
 <a href="https://github.com/madhanrajv?tab=repositories">
-  EXPLORE MY REPOSITORIES
+EXPLORE MY REPOSITORIES
 </a>
 
 </div>
@@ -161,18 +141,11 @@ alt="Live GitHub Engineering Dashboard"
 
 **Interested in technology, engineering and meaningful collaboration?**
 
-<a href="mailto:madhanv365@gmail.com">
-  <img src="https://img.shields.io/badge/LET'S_CONNECT-EMAIL_ME-70B8FF?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+[EMAIL ME](mailto:madhanv365@gmail.com)
 
-<br/><br/>
+[LINKEDIN](https://linkedin.com/in/madhanrajv) ·
+[GITHUB](https://github.com/madhanrajv)
 
-<a href="https://github.com/madhanrajv">GitHub</a>
-
-<br/><br/>
-
-**BUILD. LEARN. ENGINEER. INNOVATE.**
-
-<sub>© 2027 · Madhan Raj V</sub>
+### ENGINEERING IS ABOUT SOLVING REAL PROBLEMS.
 
 </div>
